@@ -1,10 +1,11 @@
-# Welcome to the SkeletonReactApp wiki!
+**Skeleton React App**
 
-## Client URL Settings
+**Client URL Settings**
 
-TestClientURL in keyvault
+**KeyVault**
+TestClientURL
 
-AzureDB
+**AzureDB**
 ClientCorsOrigins.Origin 
 ClientPostLogoutRedirectUris.PostLogoutRedirectUri
 ClientRedirectUris.RedirectUri
