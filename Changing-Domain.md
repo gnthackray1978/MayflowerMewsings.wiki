@@ -1,9 +1,6 @@
-# Skeleton React App
 
-## **Client URL Settings that need changing**
-\
-\
-\
+**Client URL Settings that need changing**
+
 **KeyVault**
 
 TestClientURL
