@@ -1,5 +1,8 @@
 
-**Client URL Settings that need changing**
+**Settings that need changing**
+
+**Azure CORS** 
+Need to add domains into here.
 
 **KeyVault**
 
