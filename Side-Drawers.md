@@ -1,4 +1,4 @@
-There are 2 side drawers. 
+There are 2 side drawers.
 
 They are in : 
 src\features\sidedrawer
