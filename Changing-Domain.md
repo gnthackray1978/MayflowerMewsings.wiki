@@ -30,14 +30,14 @@ ClientRedirectUris.RedirectUri
 \
 
 ### creating a new client profile
-*data needs adding in the following tables*
-clientclaims
-clientcorsorigins
-ClientGrantTypes
-ClientPostLogoutRedirectUris
-ClientRedirectUris
-Clients
-clientscopes
+*data needs adding in the following tables*  
+clientclaims  
+clientcorsorigins  
+ClientGrantTypes  
+ClientPostLogoutRedirectUris  
+ClientRedirectUris  
+Clients  
+clientscopes  
 
 
 
