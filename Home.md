@@ -1,1 +1,1 @@
-Welcome to the SkeletonReactApp wiki!
+Welcome to the Mayflower mumblings wiki!
