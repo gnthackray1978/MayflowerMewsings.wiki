@@ -6,5 +6,5 @@ In this case GNTGeoLookups.
 
 Make sure you have valid credentials setup.
 
-Check what APIs you have enabled here.
+Check what APIs you have enabled here.  
 [Map APIs Overviews](https://console.cloud.google.com/google/maps-apis/overview?project=gntgeolookups)..
