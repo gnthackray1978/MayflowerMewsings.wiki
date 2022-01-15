@@ -7,7 +7,8 @@ MSGAPIGen01
 
 ### Key Vault Entries
 
+Name:  
 MSGVault01
 
-ClientURLs  
-- separate domains with a space. 
+Secrets:  
+ClientURLs (separate domains with a space)  
